@@ -1,0 +1,20 @@
+ECET 230 | Fingerprint Safe
+Bare PCB ordering instructions
+Board dimensions are 58 x 94 mm overall with four 3.5 mm non-plated mounting holes
+
+1. Use Gerbers.zip Open the Gerbers and both Excellon drill files together in KiCad Gerber Viewer. Verify the closed outline against the final PCB dimensions, hole locations, copper clearances at the edges, pad openings and battery polarity labels. Check that plated holes align with pads and that mounting holes match the enclosure.
+
+2. Upload Gerbers.zip to the manufacturer's bare PCB quotation page. The ZIP includes front and back copper, masks, silkscreens, Edge.Cuts and separate plated and non-plated drill files. 
+
+3. Use these settings
+   Board type       Single design, two copper layers
+   Material         FR-4
+   Thickness        1.6 mm
+   Outer copper     1 oz
+   Solder mask      Green
+   Silkscreen       White
+   Surface finish   Lead-free HASL
+   Quantity         5 boards or the required prototype quantity
+   Assembly         None
+
+4. Verify the manufacturer's detected dimensions against Edge.Cuts and check the preview from both sides. Confirm cutouts, drills, mounting holes and correct layer assignments. Resolve any manufacturing warnings before placing the order. Purchase components separately using the BOM.

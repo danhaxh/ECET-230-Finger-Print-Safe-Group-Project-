@@ -1,0 +1,26 @@
+﻿References,Value / function,Footprint,Qty per board
+BZ1,Buzzer,Buzzer_Beeper:Buzzer_CUI_CPT-9019S-SMT,1
+"C1,C2,C8-C11",100 nF,Capacitor_SMD:C_0603_1608Metric,6
+C3,220uF,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,1
+C4,680uF,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,1
+C5,470uF,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,1
+"C6,C7",22 pF,Capacitor_SMD:C_0603_1608Metric,2
+D1,Green LED,LED_SMD:LED_1206_3216Metric,1
+D2,Red LED,LED_SMD:LED_1206_3216Metric,1
+D3,1N5822,Diode_THT:D_DO-201AD_P15.24mm_Horizontal,1
+GR2904,Fingerprint module header,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal,1
+J1,AVR-ISP-6,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,1
+J2,LCD_I2C,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal,1
+J3,KEYPAD_4X4,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal,1
+J4,TAMPER_SENSOR,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal,1
+J5,DOOR_SENSOR,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal,1
+J6,Servo Motor Connector,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal,1
+J7,Battery Connector,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",1
+L1,33uH,Inductor_SMD:L_Bourns_SRR1260,1
+"R1,R6,R7",10k,Resistor_SMD:R_0603_1608Metric,3
+"R2,R3",220,Resistor_SMD:R_0603_1608Metric,2
+R4,330,Resistor_SMD:R_0603_1608Metric,1
+SW1,SW_Push,Button_Switch_THT:SW_PUSH_6mm,1
+U1,ATmega1284P-A,Package_QFP:TQFP-44_10x10mm_P0.8mm,1
+U3,LM2596S-5,Package_TO_SOT_SMD:TO-263-5_TabPin3,1
+Y1,16 MHz,Crystal:Crystal_HC49-U_Vertical,1

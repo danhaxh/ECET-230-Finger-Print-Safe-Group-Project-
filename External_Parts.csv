@@ -1,0 +1,9 @@
+Connection,External part,Quantity
+GR2904,GR2904 fingerprint reader,1
+J2,16x2 LCD with I2C interface,1
+J3,4x4 membrane keypad,1
+J4,SW-520D tilt switch,1
+J5,Door closure pushbutton,1
+J6,MG90S servo,1
+J7,6-cell AA battery holder,1
+Holder,AA alkaline cells,6
